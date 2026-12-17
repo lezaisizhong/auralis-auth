@@ -1,0 +1,12 @@
+{
+  "name": "auralis-auth",
+  "version": "1.0.0",
+  "private": true,
+  "description": "乐在律中 - 管理员鉴权服务",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

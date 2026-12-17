@@ -1,0 +1,17 @@
+# Render 一键部署配置（Blueprint）
+# 在 Render 新建 Blueprint 时选择本文件即可，环境变量在网页上填。
+services:
+  - type: web
+    name: auralis-auth
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      # PORT 由 Render 自动分配，server.js 会自动读取
+      - key: AUTH_SALT
+        value: aL7rY9-YLZ-2026
+      - key: ADMIN_DIGEST
+        sync: false   # 在 Render 网页上手动填摘要
+      - key: ALLOW_ORIGIN
+        value: https://a609aaf7db70aa6ce.app.workbuddy.host
